@@ -1,0 +1,65 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets/
+.aws/
+
+# Local databases and dumps
+*.db
+*.sqlite
+*.sqlite3
+*.sql.gz
+*.dump
+pgdata/
+postgres_data/
+
+# Real accounting sources and imported documents (NEVER commit)
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.ods
+*.csv
+!tests/fixtures/*.md
+!tests/fixtures/*.py
+imports/
+uploads/
+analysis-output/
+docs/excel-analysis/*.generated.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
+npm-debug.log*
+
+# IDE / OS / temporary
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.orig
+~$*
